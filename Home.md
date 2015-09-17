@@ -9,6 +9,7 @@ You may need to install Template from CPAN.
 You will also need sitecopy
 
 Mac: 
+
     sudo port install sitecopy
 
 
